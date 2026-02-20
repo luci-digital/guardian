@@ -16,11 +16,11 @@
     "module-alias": "^2.2.2",
     "express": "^4.18.2",
     "faiss-node": "^0.3.0",
-    "langchain": "^0.2.20",
+    "langchain": "^1.2.25",
     "prebuild": "^12.1.0",
     "typescript": "^5.2.2",
     "rxjs": "^7.8.1",
-    "@langchain/community": "0.3.11"
+    "@langchain/community": "1.1.14"
   },
   "imports": {
     "#constants": "./dist/constants/index.js"
