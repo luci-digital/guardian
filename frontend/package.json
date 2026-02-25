@@ -15,7 +15,7 @@
     "@enonic/global-polyfill": "^1.0.0",
     "@formulajs/formulajs": "4.4.6",
     "@guardian/interfaces": "file:../interfaces",
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "ajv-formats": "^3.0.1",
     "angular-svg-icon": "^18.0.2",
     "angularx-qrcode": "^18.0.2",
@@ -43,8 +43,8 @@
     "zone.js": "~0.14.10"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^18.2.12",
-    "@angular/cli": "^18.2.12",
+    "@angular-devkit/build-angular": "^21.1.5",
+    "@angular/cli": "^21.1.5",
     "@angular/compiler-cli": "^18.2.12",
     "@types/file-saver": "^2.0.5",
     "@types/jasmine": "~3.6.0",
